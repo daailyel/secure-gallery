@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Secure Gallery </h1>
+    <p class="subtitle">Demonstração de autenticação e segurança</p>
+
+    <input type="text" id="user" placeholder="Usuário">
+    <input type="password" id="pass" placeholder="Senha">
+
+    <div class="buttons">
+      <button class="danger" onclick="loginVulneravel()">Modo Vulnerável</button>
+      <button class="safe" onclick="loginSeguro()">Modo Seguro</button>
+    </div>
+
+    <p id="msg"></p>
+
+    <div class="info">
+      <p><strong>Teste:</strong></p>
+      <p>✔ admin / 123</p>
+      <p> admin'-- (bypass)</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
